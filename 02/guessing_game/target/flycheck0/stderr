@@ -1,0 +1,5 @@
+    Blocking waiting for file lock on build directory
+    Checking getrandom v0.4.3
+    Checking rand v0.10.4
+    Checking guessing_game v0.1.0 (C:\Users\ulise\OneDrive\Documents\github\RUST-2026\guessing_game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.59s
