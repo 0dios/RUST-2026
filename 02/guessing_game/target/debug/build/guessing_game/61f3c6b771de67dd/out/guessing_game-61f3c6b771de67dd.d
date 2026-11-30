@@ -1,5 +1,0 @@
-C:\Users\ulise\OneDrive\Documents\github\RUST-2026\guessing_game\target\debug\build\guessing_game/61f3c6b771de67dd\out\guessing_game-61f3c6b771de67dd.d: src\main.rs
-
-C:\Users\ulise\OneDrive\Documents\github\RUST-2026\guessing_game\target\debug\build\guessing_game/61f3c6b771de67dd\out\libguessing_game-61f3c6b771de67dd.rmeta: src\main.rs
-
-src\main.rs:
